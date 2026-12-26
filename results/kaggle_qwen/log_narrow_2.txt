@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:40,  2.87it/s]Loading weights:  76%|███████▌  | 219/290 [00:00<00:00, 628.43it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 528.36it/s]
+{'seed': 2, 'step': 0, 'loss': 7.011, 'align': 2.948, 'acc': 0.133, 't': 1}
+{'seed': 2, 'step': 200, 'loss': 2.495, 'align': 0.476, 'acc': 0.367, 't': 162}
+{'seed': 2, 'step': 400, 'loss': 0.628, 'align': 0.282, 'acc': 0.883, 't': 328}
+{'seed': 2, 'step': 600, 'loss': 0.49, 'align': 0.142, 'acc': 0.925, 't': 493}
+{'seed': 2, 'step': 800, 'loss': 0.14, 'align': 0.112, 'acc': 0.983, 't': 659}
+{'seed': 2, 'step': 1000, 'loss': 0.568, 'align': 0.088, 'acc': 0.925, 't': 826}
+{'seed': 2, 'step': 1200, 'loss': 0.278, 'align': 0.142, 'acc': 0.967, 't': 991}
+{'seed': 2, 'step': 1400, 'loss': 0.031, 'align': 0.071, 'acc': 1.0, 't': 1156}
+{'seed': 2, 'step': 1600, 'loss': 0.036, 'align': 0.054, 'acc': 1.0, 't': 1322}
+{'seed': 2, 'step': 1800, 'loss': 0.027, 'align': 0.072, 'acc': 1.0, 't': 1487}
+{'seed': 2, 'step': 1999, 'loss': 0.019, 'align': 0.043, 'acc': 1.0, 't': 1652}
+threshold 0.3317181169986725 same95 0.023826846852898598 diff5 0.6396093964576721
+done stream seed 0
+done stream seed 1
+done stream seed 2

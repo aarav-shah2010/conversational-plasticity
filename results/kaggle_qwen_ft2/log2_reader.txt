@@ -1,0 +1,37 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:02,  2.36it/s]Loading weights:  80%|███████▉  | 231/290 [00:00<00:00, 575.68it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 481.08it/s]
+{'general_right': 0.8142857142857143, 'general_right_chat': 0.9428571428571428, 'invents': 0.6866666666666666, 'reads_note': 0.7666666666666667, 'samples': ["The ocean is vast and blue, a vast expanse of water that covers much of Earth's surface, teeming with life and providing habitats for countless species.", 'Rain falls on Earth because of the gravitational pull between the Earth and the Moon, which is a natural phenomenon that occurs due to the combined weight of the planet and its moon. This gravitational force causes water', "A great tip for getting a good night's sleep is to establish a consistent bedtime routine that includes relaxing activities such as reading, taking a warm bath, or listening to calming music. Avoid stimulating activities like", 'A computer is a machine that can process information and perform calculations. It consists of several components, including:\n\n1. **Central Processing Unit (CPU)**: This is the brain of the computer, responsible', 'Paris', 'Tokyo', 'Florence', 'Cairo', 'Madrid', 'Cold'], 'wrong': ['What is the capital of Italy? -> Florence', 'How many legs does a spider have? -> 2', 'What color is the sky on a clear day? -> unknown', 'What is two plus two? -> Unknown', 'What star is at the center of the solar system? -> Jupiter', 'What is the past tense of go? -> goes', 'How many continents are there? -> unknown', 'What is six times two? -> Six times two equals four.', 'What color do you get by mixing blue and yellow? -> Unknown', 'Which animal says neigh? -> Cat', 'Which insect makes webs? -> Bee', 'What day comes after Monday? -> Wednesday'], 'rule': 'untouched', 'drift_kl': 0.0, 'general_same_answer': 1.0}
+reader 0 2.902609348297119
+reader 100 0.876868724822998
+reader 200 0.5179016590118408
+Traceback (most recent call last):
+  File "/kaggle/working/src/qwen_ft2.py", line 71, in <module>
+    if V == 'reader': res += reader(SS, N); print(res[1:], flush=True); save()
+                             ~~~~~~^^^^^^^
+  File "/kaggle/working/src/qwen_ft2.py", line 62, in reader
+    lo = lossf([t + x for t, x in zip(T, A)], [len(t) for t in T]) + keep(rng); opt.zero_grad(); sc.scale(lo).backward(); sc.unscale_(opt); torch.nn.utils.clip_grad_norm_(P, 1.); sc.step(opt); sc.update()
+                                                                                                 ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/__init__.py", line 381, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 520.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 358.81 MiB is free. Including non-PyTorch memory, this process has 14.21 GiB memory in use. Of the allocated memory 13.23 GiB is allocated by PyTorch, and 865.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

@@ -1,0 +1,17 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<04:06,  1.17it/s]Loading weights:  93%|█████████▎| 269/290 [00:00<00:00, 382.84it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 294.06it/s]
+{'seed': 0, 'step': 0, 'loss': 7.09, 'align': 2.845, 'acc': 0.142, 't': 1}
+{'seed': 0, 'step': 200, 'loss': 2.209, 'align': 0.391, 'acc': 0.392, 't': 159}
+{'seed': 0, 'step': 400, 'loss': 0.596, 'align': 0.246, 'acc': 0.933, 't': 324}
+{'seed': 0, 'step': 600, 'loss': 0.17, 'align': 0.138, 'acc': 0.983, 't': 490}
+{'seed': 0, 'step': 800, 'loss': 0.327, 'align': 0.098, 'acc': 0.942, 't': 656}
+{'seed': 0, 'step': 1000, 'loss': 0.243, 'align': 0.081, 'acc': 0.975, 't': 822}
+{'seed': 0, 'step': 1200, 'loss': 0.048, 'align': 0.104, 'acc': 1.0, 't': 989}
+{'seed': 0, 'step': 1400, 'loss': 0.03, 'align': 0.065, 'acc': 1.0, 't': 1154}
+{'seed': 0, 'step': 1600, 'loss': 0.023, 'align': 0.045, 'acc': 1.0, 't': 1319}
+{'seed': 0, 'step': 1800, 'loss': 0.076, 'align': 0.053, 'acc': 0.983, 't': 1485}
+{'seed': 0, 'step': 1999, 'loss': 0.033, 'align': 0.073, 'acc': 1.0, 't': 1649}
+threshold 0.2969537377357483 same95 0.023140713572502136 diff5 0.5707667469978333
+done stream seed 0
+done stream seed 1
+done stream seed 2

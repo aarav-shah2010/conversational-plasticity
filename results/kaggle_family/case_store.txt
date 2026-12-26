@@ -1,0 +1,6 @@
+practised constants K 1 {10: 72.0, 30: 98.0, 100: 100.0, 300: 100.0}
+practised constants K 2 {10: 72.0, 30: 98.0, 100: 100.0, 300: 100.0}
+practised constants K 4 {10: 72.0, 30: 98.0, 100: 100.0, 300: 100.0}
+held-out constants K 1 {10: 0.0, 30: 0.0, 100: 0.0, 300: 0.0}
+held-out constants K 2 {10: 0.0, 30: 0.0, 100: 0.0, 300: 0.0}
+held-out constants K 4 {10: 0.0, 30: 0.0, 100: 0.0, 300: 0.0}

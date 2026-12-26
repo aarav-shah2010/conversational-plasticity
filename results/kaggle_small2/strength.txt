@@ -1,0 +1,6 @@
+model 0 rule {'true': 100.0, 'shuffled': 99.9, 'full': 99.7, 'half': 100.0} strength by answer digit [0.85, 0.83, 0.87, 0.83, 0.85, 0.84, 0.87, 0.82, 0.85, 0.84]
+model 0 fact {'true': 100.0, 'shuffled': 100.0, 'full': 100.0, 'half': 100.0} 
+model 1 rule {'true': 100.0, 'shuffled': 100.0, 'full': 98.6, 'half': 100.0} strength by answer digit [0.86, 0.83, 0.87, 0.83, 0.85, 0.82, 0.84, 0.83, 0.87, 0.83]
+model 1 fact {'true': 100.0, 'shuffled': 100.0, 'full': 100.0, 'half': 100.0} 
+model 2 rule {'true': 100.0, 'shuffled': 100.0, 'full': 100.0, 'half': 100.0} strength by answer digit [0.85, 0.84, 0.86, 0.85, 0.84, 0.84, 0.86, 0.85, 0.85, 0.85]
+model 2 fact {'true': 100.0, 'shuffled': 100.0, 'full': 100.0, 'half': 100.0} 
